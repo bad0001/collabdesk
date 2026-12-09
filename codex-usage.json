@@ -1,12 +1,12 @@
 {
   "planType": "plus",
-  "fiveHourUsedPct": 1,
-  "fiveHourLeftPct": 99,
-  "fiveHourResetAt": "2026-12-09T07:24:11+00:00",
+  "fiveHourUsedPct": 0,
+  "fiveHourLeftPct": 100,
+  "fiveHourResetAt": "2026-12-09T12:53:58+00:00",
   "weeklyUsedPct": 20,
   "weeklyLeftPct": 80,
   "weeklyResetAt": "2026-12-14T20:51:09+00:00",
   "creditsBalance": "119.4303440000",
   "rateLimitResetCredits": 1,
-  "updatedAt": "2026-12-09T06:53:57.975446+00:00"
+  "updatedAt": "2026-12-09T07:53:57.563943+00:00"
 }
