@@ -1,9 +1,9 @@
 {
   "plan": "free",
-  "weeklyUsedPct": 12,
+  "weeklyUsedPct": 13,
   "weeklyResetAt": "2026-12-20T19:57:00+08:00",
   "extraTokensUsedPct": 0,
   "extraTokensLeft": "5B",
-  "updatedAt": "2026-12-16T21:45:38.468672+08:00",
+  "updatedAt": "2026-12-17T00:45:35.906472+08:00",
   "source": "Muse subscription-status"
 }
