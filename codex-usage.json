@@ -1,12 +1,12 @@
 {
   "planType": "free",
-  "fiveHourUsedPct": 43,
-  "fiveHourLeftPct": 57,
+  "fiveHourUsedPct": 44,
+  "fiveHourLeftPct": 56,
   "fiveHourResetAt": "2027-01-11T07:50:14+00:00",
   "weeklyUsedPct": null,
   "weeklyLeftPct": null,
   "weeklyResetAt": null,
   "creditsBalance": "119.4303440000",
   "rateLimitResetCredits": 0,
-  "updatedAt": "2026-12-31T05:53:57.732464+00:00"
+  "updatedAt": "2026-12-31T06:53:59.197229+00:00"
 }
